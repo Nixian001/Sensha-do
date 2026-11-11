@@ -31,36 +31,42 @@ body
     right:0;
 }
 
-ul .menu
+ul.menu
 {
     list-style-type: none;
     margin: 0;
-    padding: 0;
+    padding: 5px;
     background-color: blueviolet;
     display: flex;
     justify-content: center;
+    bottom: 0;
+    position: fixed;
+    width: 50%;
 }
 
-ul li button
+ul.menu li.menu-option
 {
     display:block;
-    color:indigo;
+    color: indigo;
     padding: 14px, 16px;
     text-decoration: none;
 }
 
-ul li button:hover
+ul.menu li.menu-option button
 {
-    color:aliceblue;
+    font-family: robusta-show;
+    color: indigo;
+    background-color:aliceblue;
+}
+
+ul.menu li.menu-option button:hover
+{
+    color: aliceblue;
     background-color: indigo;
 }
 
-button
-{
-    font-family: robusta-show;  
-}
 
-button .active
+ul.menu li.menu-option button.active
 {
     background-color: violet;
     color: springgreen;
