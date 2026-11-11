@@ -1,0 +1,67 @@
+@font-face {
+    font-family: robusta-show;
+    src: url("./resources/fonts/Robusta\ Show.ttf");
+}
+
+body
+{
+    font-family: robusta-show;
+}
+
+.split
+{
+    height:100%;
+    position:fixed;
+    z-index:1;
+    top:0;
+    overflow-x:hidden;
+    padding-top:20px;
+    width:50%;
+}
+
+.left
+{
+    background-color: pink;
+    left:0;
+}
+
+.right
+{
+    background-color: aquamarine;
+    right:0;
+}
+
+ul .menu
+{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: blueviolet;
+    display: flex;
+    justify-content: center;
+}
+
+ul li button
+{
+    display:block;
+    color:indigo;
+    padding: 14px, 16px;
+    text-decoration: none;
+}
+
+ul li button:hover
+{
+    color:aliceblue;
+    background-color: indigo;
+}
+
+button
+{
+    font-family: robusta-show;  
+}
+
+button .active
+{
+    background-color: violet;
+    color: springgreen;
+}
