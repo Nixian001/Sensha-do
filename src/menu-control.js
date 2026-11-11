@@ -1,11 +1,17 @@
-mode:int = 0
+let selectedMenuId = 0
+const menuButtons = document.getElementsByClassName("menu-button");
 
-void SwitchTab(tabid)
+function SwitchTab(tabid)
 {
-    mode=tabid;
+    selectedMenuId=tabid;
+    UpdateNavbar();
 }
 
-void UpdateMenu()
+function UpdateNavbar()
 {
-    
+    for (let i = 0; i<menuButtons.length;i++)
+    {
+        menuButtons[i].classList = "menu-button"
+    }
+    document.getElementById("menu-option-" + String(selectedMenuId)).classList.add("active")
 }

@@ -2,6 +2,8 @@
 <head>
     <title> Tankery Strategy Game </title>
     <link rel="stylesheet" href="./stylesheet.css">
+
+    <!-- Include Scripts -->
 </head>
 
 <body>
@@ -13,21 +15,32 @@
         <div>
             <ul class="menu">
                 <li class="menu-option">
-                    <button type="button" class="active">Tab</button>
+                    <button onclick="SwitchTab(1)" type="button" class="active menu-button" id="menu-option-1">
+                        Log
+                    </button>
                 </li>
                 <li class="menu-option">
-                    <button type="button">Tab</button>
+                    <button onclick="SwitchTab(2)" type="button" class="menu-button" id="menu-option-2">
+                        Students
+                    </button>
                 </li>
                 <li class="menu-option">
-                    <button type="button">Tab</button>
+                    <button onclick="SwitchTab(3)" type="button" class="menu-button" id="menu-option-3">
+                        Calendar
+                    </button>
                 </li>
                 <li class="menu-option">
-                    <button type="button">Tab</button>
+                    <button onclick="SwitchTab(4)" type="button" class="menu-button" id="menu-option-4">
+                        Summary
+                    </button>
                 </li>
                 <li class="menu-option">
-                    <button type="button">Tab</button>
+                    <button onclick="SwitchTab(5)" type="button" class="menu-button" id="menu-option-5">
+                        Options
+                    </button>
                 </li>
             </ul>
         </div>
     </div>
+     <script src="./src/menu-control.js"></script>
 </body>
