@@ -1,11 +1,23 @@
 <html lang="en">
     <head>
         <title>Logs</title>
+        <link href="../styles/calendar.css" rel="stylesheet">
         <style>
             body {background-color: aliceblue;}
         </style>
     </head>
     <body>
-            This is the calendar Page
+        <div class="cal-year">
+            <ul class="cal-year-pagination">
+                <li><button type="button" class="cal-year-button active" id="cal-year-button-y1">Year 1</button></li>
+                <li><button type="button" class="cal-year-button" id="cal-year-button-y2">Year 2</button></li>
+                <li><button type="button" class="cal-year-button" id="cal-year-button-y3">Year 3</button></li>
+                <li><button type="button" class="cal-year-button" id="cal-year-button-y4">Year 4</button></li>
+                <li><button type="button" class="cal-year-button" id="cal-year-button-y5">Year 5</button></li>
+            </ul>
+        </div>
+        <div id="calendar-container"></div>
+        <script type="module" src="/src/cal-control.ts"></script>
+
     </body>
 </html>
