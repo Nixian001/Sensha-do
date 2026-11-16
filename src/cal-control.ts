@@ -17,6 +17,8 @@ function UpdateViewCalendar()
         but.classList.remove("active");
     }
 
+    document.getElementById(`cal-year-button-y${viewYear}`)?.classList.add("active");
+    GenerateCalendar();
 }
 
 function GenerateCalendar()
