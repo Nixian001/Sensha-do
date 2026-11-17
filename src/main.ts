@@ -24,7 +24,7 @@ export class GameData
     public PassTurn():void
     {
         this._date += 1;
-        console.log(`A new day! today is ${Math.round(this._date/24)}/${this._date%24}`)
+        console.log(`A new day! today is ${Math.floor(this._date/24)}/${this._date%24}`)
     }
 }
 
