@@ -1,18 +1,38 @@
 export class GameData
 {
-    public static readonly instance = new GameData();
-    public date:number = 0;
+    private static _instance: GameData = new GameData();
+    private _date:number = 0;
 
     constructor() {
-        this.date = 0;
+        if (GameData._instance)
+        {
+            throw new Error("ERROR: INSTANTIATION FAILED: Use GameData.getInstance() instead of new!");
+        }
+        GameData._instance = this;
     }
 
-    /**
-     * PassTurn
-     */
-    public PassTurn() {
-        this.date++;
+    public static getInstance():GameData
+    {
+        return this._instance;
+    }
+
+    public getDate():number
+    {
+        return this._date;
+    }
+
+    public PassTurn():void
+    {
+        this._date += 1;
+        console.log(`A new day! today is ${Math.round(this._date/24)}/${this._date%24}`)
     }
 }
 
-document.getElementById("pass-turn")?.addEventListener("click", GameData.instance.PassTurn);
+declare global {
+    interface Window {
+        gameData: GameData;
+    }
+}
+window.gameData = GameData.getInstance();
+
+document.getElementById("pass-turn")?.addEventListener("click", () => {GameData.getInstance().PassTurn();});

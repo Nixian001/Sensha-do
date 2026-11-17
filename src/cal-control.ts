@@ -1,6 +1,8 @@
-// import { GameData } from "./main";
+import { GameData } from "./main";
+
 let viewYear = 1;
 
+const GD:GameData = (window.parent as Window & { gameData:GameData }).gameData;
 const yearButtons:HTMLCollectionOf<HTMLButtonElement> = document.getElementsByClassName("cal-year-button") as HTMLCollectionOf<HTMLButtonElement>;
 const DayButtons:HTMLCollectionOf<HTMLButtonElement> = document.getElementsByClassName("cal-day-button") as HTMLCollectionOf<HTMLButtonElement>;
 
@@ -43,6 +45,12 @@ function GenerateCalendar()
         btn.classList.add("cal-day-button");
         btn.onclick = function(){CheckDay(absDay);};
         btn.textContent = `${el} ${months[i]}`;
+        console.log(`absDay = ${absDay} | date = ${GD.getDate()}`);
+        if (absDay < GD.getDate())
+        {
+            div.classList.add("past");
+        }
+        else if (absDay == GD.getDate()) div.classList.add("today");
         div.appendChild(btn);
         calcont!.appendChild(div);
     }

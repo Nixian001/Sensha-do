@@ -6,7 +6,7 @@
 body
 {
     font-family: robusta-show;
-    background-color: lawngreen;
+    background-color: #7cfc00;
     margin: 0;
 }
 
@@ -95,4 +95,9 @@ button
     height: 100%;
     border-color: transparent;
     background-color: cornflowerblue;
+}
+
+#calendar-container div.cal-day-div.past button
+{
+    background-color: gray;
 }
