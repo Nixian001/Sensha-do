@@ -2,6 +2,7 @@ export class GameData
 {
     private static _instance: GameData = new GameData();
     private _date:number = 0;
+    private _updateAction:Function = console.timeLog;
 
     constructor() {
         if (GameData._instance)
@@ -25,6 +26,12 @@ export class GameData
     {
         this._date += 1;
         console.log(`A new day! today is ${Math.floor(this._date/24)}/${this._date%24}`)
+        this._updateAction();
+    }
+
+    public SetUpdateFunction(action:Function):void
+    {
+        this._updateAction = action;
     }
 }
 

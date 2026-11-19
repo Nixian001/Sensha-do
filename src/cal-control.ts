@@ -71,3 +71,5 @@ Array.from(document.getElementsByClassName("cal-year-button")).forEach((el:Eleme
         console.info(`button with id number [${i}] found and created`);
     }
 );
+
+GD.SetUpdateFunction(UpdateViewCalendar);
