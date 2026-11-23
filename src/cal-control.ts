@@ -1,5 +1,7 @@
 import { GameData } from "./main";
 
+console.log("Beep Boop");
+
 let viewYear = 1;
 
 const GD:GameData = (window.parent as Window & { gameData:GameData }).gameData;

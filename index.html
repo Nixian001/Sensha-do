@@ -1,54 +1,52 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Tankery Strategy Game </title>
-    <link rel="stylesheet" href="./styles/stylesheet.css">
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-  </head>
-  <body>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> Tankery Strategy Game </title>
+        <link rel="stylesheet" href="./styles/stylesheet.scss">
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    </head>
+    <body>
         <div class="left split">
-        <h1>left side</h1>
-        <button type="button" id="pass-turn">Pass turn</button>
-    </div>
-
-    <div class="right split">
-        <div class="right-menu">
-            <iframe title="Right Side Panel" src="./pages/log.html" id="right-menu-iframe" class="responsive-iframe"></iframe>
+            <h1>left side</h1>
+            <button type="button" id="pass-turn">Pass turn</button>
         </div>
 
-        <div>
-            <ul class="menu">
-                <li class="menu-option">
-                    <button onclick="SwitchTab(1)" type="button" class="active menu-button" id="menu-option-1">
-                        Log
-                    </button>
-                </li>
-                <li class="menu-option">
-                    <button onclick="SwitchTab(2)" type="button" class="menu-button" id="menu-option-2">
-                        Students
-                    </button>
-                </li>
-                <li class="menu-option">
-                    <button onclick="SwitchTab(3)" type="button" class="menu-button" id="menu-option-3">
-                        Calendar
-                    </button>
-                </li>
-                <li class="menu-option">
-                    <button onclick="SwitchTab(4)" type="button" class="menu-button" id="menu-option-4">
-                        Summary
-                    </button>
-                </li>
-                <li class="menu-option">
-                    <button onclick="SwitchTab(5)" type="button" class="menu-button" id="menu-option-5">
-                        Options
-                    </button>
-                </li>
-            </ul>
+        <div class="right split">
+            <div class="right-menu" id="right-menu-div"></div>
+
+            <div>
+                <ul class="menu">
+                    <li class="menu-option">
+                        <button onclick="SwitchTab(1)" type="button" class="active menu-button" id="menu-option-1">
+                            Log
+                        </button>
+                    </li>
+                    <li class="menu-option">
+                        <button onclick="SwitchTab(2)" type="button" class="menu-button" id="menu-option-2">
+                            Students
+                        </button>
+                    </li>
+                    <li class="menu-option">
+                        <button onclick="SwitchTab(3)" type="button" class="menu-button" id="menu-option-3">
+                            Calendar
+                        </button>
+                    </li>
+                    <li class="menu-option">
+                        <button onclick="SwitchTab(4)" type="button" class="menu-button" id="menu-option-4">
+                            Summary
+                        </button>
+                    </li>
+                    <li class="menu-option">
+                        <button onclick="SwitchTab(5)" type="button" class="menu-button" id="menu-option-5">
+                            Options
+                        </button>
+                    </li>
+                </ul>
+            </div>
         </div>
-    </div>
-    <script src="./src/menu-control.ts"></script>
-    <script type="module" src="/src/main.ts"></script>
-  </body>
+        <script src="./src/menu-control.ts"></script>
+        <script type="module" src="/src/main.ts"></script>
+    </body>
 </html>
