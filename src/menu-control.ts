@@ -1,3 +1,5 @@
+import { GameData } from "./main";
+
 let selectedMenuId:number = 0
 const menuButtons:HTMLCollectionOf<HTMLButtonElement> = document.getElementsByClassName("menu-button") as HTMLCollectionOf<HTMLButtonElement>;
 const menudiv:HTMLDivElement = document.getElementById("right-menu-div") as HTMLDivElement;
@@ -28,6 +30,7 @@ async function UpdateNavbar()
     }
     
     setInnerHTML(menudiv, pageCache.get(pages[selectedMenuId-1])!);
+    GameData.getInstance().Update();
 }
 
 function setInnerHTML(elm:HTMLElement, html:string) {

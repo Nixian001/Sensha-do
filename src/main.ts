@@ -33,6 +33,11 @@ export class GameData
     {
         this._updateAction = action;
     }
+
+    public Update()
+    {
+        this._updateAction();
+    }
 }
 
 declare global {
