@@ -1,0 +1,39 @@
+div.logs
+{
+    background-color: aquamarine;
+    overflow: auto;
+    white-space: nowrap;
+
+
+    div.log-item
+    {
+        display: block;
+        padding: 12px;
+        text-decoration: none;
+        background-color: aliceblue;
+        margin: 20px;
+        min-height: 20%;
+        overflow-wrap: break-word;
+        text-wrap: pretty;
+        overflow: hidden;
+
+        .log-icon
+        {
+            float: left;
+            padding: 5px;
+            width: 15%;
+            aspect-ratio: 1.0;
+            background-color: pink;
+            left: 0;
+            margin: 5px;
+        }
+
+        .log-text
+        {
+            right: 0;
+            // width: 70%;
+            padding: 15px;
+            word-wrap:break-word;
+        }
+    }
+}

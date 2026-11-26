@@ -1,3 +1,5 @@
+// import { Logger } from "./logs";
+
 export class GameData
 {
     private static _instance: GameData = new GameData();
@@ -27,6 +29,7 @@ export class GameData
         this._date += 1;
         console.log(`A new day! today is ${Math.floor(this._date/24)}/${this._date%24}`)
         this._updateAction();
+        // Logger.log("about:about", "The Day Passes");
     }
 
     public SetUpdateFunction(action:Function):void

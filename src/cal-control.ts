@@ -1,7 +1,5 @@
 import { GameData } from "./main";
 
-console.log("Beep Boop");
-
 let viewYear = 1;
 
 const GD:GameData = (window.parent as Window & { gameData:GameData }).gameData;
@@ -39,7 +37,7 @@ function GenerateCalendar()
     for (let i:number = 0; i < 24; i++)
     {
         const absDay = (24 * (viewYear-1)) + i;
-        let el:string = i % 2 == 0 ? "Early" : "Late";
+        const el:string = i % 2 == 0 ? "Early" : "Late";
         const div = document.createElement("div");
         div.id = `cal-${el}-${months[i]}`;
         div.classList.add("cal-day-div");
